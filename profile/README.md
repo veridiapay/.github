@@ -4,7 +4,7 @@
   <h1>VeridiaPay</h1>
   
   <p>
-    <b>Redefining how Africa connects to the global economy. 🌍</b>
+    <b>Redefining how Africa connects to the global economy</b>
   </p>
   
   <a href="https://veridiapay.com">Website</a> •
