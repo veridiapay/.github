@@ -38,5 +38,5 @@ We are currently in **Stealth Build Mode**.
 ---
 
 <div align="center">
-  <sub>Built with ❤️ in Nigeria. © 2025 VeridiaPay.</sub>
+  <b>Built with ❤️ in Nigeria. © 2025 VeridiaPay.</b>
 </div>
