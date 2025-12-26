@@ -19,7 +19,7 @@ We are building the financial rails for the next billion users. VeridiaPay lever
 
 ### 🛠️ Technology Stack
 We believe in using robust, scalable tools to build secure financial infrastructure.
-> **Check out our full tech stack on [StackShare](https://stackshare.io/companies/veridiapay)**
+> **Check out our full tech stack on [StackShare](https://stackshare.io/veridiapay)**
 
 ### 🏗️ Ecosystem Roadmap
 We are currently building the foundational layers of the VeridiaPay ecosystem. 
@@ -32,7 +32,7 @@ We are currently in **Stealth Build Mode**.
 
 | Inquiry | Action |
 | :--- | :--- |
-| **Partnerships** | [📩 Email Partnerships](mailto:partnerships@veridiapay.com) |
+| **Partnerships** | [📩 Email Partnerships](mailto:veridiapay@gmail.com) |
 | **Support** | [💬 Chat with Support](https://wa.me/2348162550751?text=Hello,%20I%20want%20to%20support%20VeridiaPay.) |
 
 ---
